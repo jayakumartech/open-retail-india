@@ -1,17 +1,20 @@
 # Open Retail India
 
-Mobile-first Tamil + English retail billing and inventory starter.
+Mobile-first Tamil + English retail billing and inventory application.
 
-## Version 1.3
-- Sales returns increase stock
-- Purchase returns reduce stock (cannot exceed available stock)
-- Stock adjustments for damage, loss, count correction or found stock
-- Customer and supplier outstanding summaries from manual ledger entries
-- Daily activity report for sales, returns and purchases
-- Existing billing, customer/supplier, purchase entry, themes and JSON backup retained
+## Version 1.5.0
+- Adds section navigation for Overview, Inventory, Parties, Purchases, Operations and Finance.
+- Adds dashboard preferences: show or hide overview widgets and sections.
+- Adds Light, Dark and Grey appearance choices.
+- Adds optional dashboard background image with readability overlay and reset.
+- Saves interface preferences locally in this browser, separately from business records.
+- Retains the existing V1.4 billing, inventory, purchases, returns, ledger and finance modules.
 
-## Important limitations
-This is a local browser prototype. Data stays in this browser's local storage. Returns are stock-operation records only; they do not automatically issue GST credit/debit notes, refund money, reverse invoice tax, or update party ledgers. The daily report is not a complete profit-and-loss statement and excludes COGS and operating expenses. No cloud sync, authentication or statutory accounting compliance is provided. Back up data regularly.
+## Getting started
+Open the GitHub Pages website on a mobile or desktop browser. Use the Customize button to adjust the dashboard and appearance.
+
+## Data and limitations
+Business records continue to use browser local storage. Interface preferences use a separate local storage key. Clearing browser data or changing browsers/devices can remove locally stored records and preferences. Export backups regularly. This release does not provide cloud sync, authentication, multi-device sync, statutory accounting certification, or payment-provider verification.
 
 ## License
 MIT
